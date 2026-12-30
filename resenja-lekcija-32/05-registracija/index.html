@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<title>Registracija</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form onsubmit="return validation();">
+  <label for="name">Ime:</label>
+  <input type="text" id="name">
+  <span id="name_error" class="greska">Unesi ispravno ime</span>
+  <br>
+  <label for="age">Godine:</label>
+  <input type="text" id="age">
+  <span id="age_error" class="greska">Unesi ispravne godine</span>
+  <br>
+  <label for="city">Grad:</label>
+  <input type="text" id="city">
+  <span id="city_error" class="greska">Unesi grad</span>
+  <br>
+  <button type="submit">Pošalji</button>
+</form>
+<script src="js/main.js"></script>
+</body>
+</html>

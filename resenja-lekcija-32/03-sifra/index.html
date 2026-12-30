@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<title>Šifra proizvoda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form onsubmit="return validation();">
+  <label for="sifra">Šifra:</label>
+  <input type="text" id="sifra">
+  <span id="sifra_error" class="greska">Šifra ima 3 velika slova i 3 cifre</span>
+  <br>
+  <button type="submit">Pošalji</button>
+</form>
+<script src="js/main.js"></script>
+</body>
+</html>
